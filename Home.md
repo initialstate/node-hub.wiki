@@ -21,3 +21,5 @@ In this step-by-step tutorial, you will:
 - learn how to install and start a NodeJS server on the Raspberry Pi
 - learn how to connect to and stream through the "hub"
 - become obsessed with placing tiny devices all over your home
+
+[Part 1: NodeJS Server >>](Part-1.-NodeJS-Server)
