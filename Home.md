@@ -13,7 +13,7 @@ By using a device actually capable of using security protocols, like the Raspber
 
 ```
 Project level: Beginner
-Approximate time to complete: 20 minutes (if your Pi is up-to-date and running Jessie already)
+Approximate time to complete: 20 minutes (if your Pi is up-to-date & running Jessie already)
 Smart home possibilities: Limitless
 ```
 
