@@ -44,7 +44,8 @@ $ sudo apt-get update
 $ sudo apt-get upgrade
 $ sudo apt-get dist-upgrade
 ```
-Once the update gets close to finishing, you may be prompted for a couple responses. Most are trivial and depend on your preference (you should probably say yes to restarting services while upgrading, and yes to replacing all config files - these should be the default options), but there is a very important one you need to watch for! If you see: ```
+Once the update gets close to finishing, you may be prompted for a couple responses. Most are trivial and depend on your preference (you should probably say yes to restarting services while upgrading, and yes to replacing all config files - these should be the default options), but there is a very important one you need to watch for! If you see:
+```
 Disable SSH password authentication for root?
 ```
 **Type NO.** Otherwise you won't be able to SSH in!
