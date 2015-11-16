@@ -1,3 +1,4 @@
+<img src="https://upload.wikimedia.org/wikipedia/en/8/87/Jessie_(Toy_Story).png" align="left"/>
 When upgrading your current OS to Jessie, you will probably want an ethernet connection handy because it can bring update time way down. This is not required, but highly recommended if a hard connection is available.
 
 If you need to check whether or not you're already running Jessie, run the following command:
@@ -56,4 +57,4 @@ $ sudo reboot
 ```
 When your Pi boots, you'll be running Jessie!
 
-[<< **Part 1**: NodeJS Server](Part-1.-NodeJS-Server) - [Part 1: Install Node >>](Part-1.-Install-Node)
+[<< Part 1: NodeJS Server](Part-1.-NodeJS-Server) - [Part 1: Install Node >>](Part-1.-Install-Node)
