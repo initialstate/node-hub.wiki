@@ -1,0 +1,17 @@
+###Step 1: Set environmental variables
+Before we actually start running the NodeJS server (aka the hub), we need to set two important parameters:
+
+1: **IS_HUB_PORT:** The default port that the server uses is 80 - the most common port of them all. IP addresses specify machine; ports specify specific services on that machine. That being said, port 80 is already being used by the Pi. In fact, the first 1000 ports are already being used by the Pi. So we need to set this to something above 1000, like, say, 8080.
+
+> Note: If you start the server using super user privileges (sudo), then you can run on port 80
+
+To set the port to something different, we can create an “environmental variable”, or a variable that is accessible by the entire system (depending on where you put it):
+```
+$ export IS_HUB_PORT=8080
+```
+2: **IS_API_ACCESS_KEY:** This is how the hub knows which Initial State account to send the data it receives to. 
+
+We’re going to create another environmental variable with our access key. Run this command, replacing “Your_Access_Key” with the access key from your Initial State account (available under ["Manage my account"](https://www.initialstate.com/app#/account)):
+```
+$ export IS_API_ACCESS_KEY=“Your_Access_Key”
+```
