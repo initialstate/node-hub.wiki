@@ -1,0 +1,16 @@
+Time to actually install the NodeJS server that our company Javascript wizard whipped together to accept events and then stream them to Initial State.
+
+All we have to do is clone this repository onto the Pi:
+```
+$ git clone https://github.com/InitialState/node-hub.git
+```
+
+Once that's done, navigate into the node-hub directory and use npm (installed when we installed node) to install the server:
+```
+$ cd node-hub
+$ npm install
+```
+
+Now we can get onto actually running the server!
+
+[<< Part 1: Install Node](Part-1.-Install-Node) - [Part 1: Initialize & Run the Server >>](Part-1.-Initialize-&-Run-the-Server)
