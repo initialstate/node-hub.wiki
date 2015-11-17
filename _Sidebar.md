@@ -5,6 +5,7 @@
     - [Upgrade to Raspbian Jessie](Part-1.-Upgrade-to-Raspbian-Jessie)
     - [Install Node](Part-1.-Install-Node)
     - [Install the NodeJS Server](Part-1.-Install-the-NodeJS-Server)
+    - [Initial State](Part-1.-Initial-State)
     - [Initialize & Run the Server](Part-1.-Initialize-&-Run-the-Server)
 - [**Part 2**: Using the Hub](Part-2.-Using-the-Hub)
     - [Basic HTTP POST](Part-2.-Basic-HTTP-POST)
