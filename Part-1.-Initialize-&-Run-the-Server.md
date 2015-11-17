@@ -15,3 +15,20 @@ We’re going to create another environmental variable with our access key. Run 
 ```
 $ export IS_API_ACCESS_KEY=“Your_Access_Key”
 ```
+
+> Note: This way of exporting environmental variables is temporary - they will disappear after powering down or rebooting the Pi. We will address this later.
+
+###Step 2. Start the hub
+To actually start running the hub, make sure that you are in the node-hub directory:
+```
+$ cd node-hub
+```
+Run this command (if you want it to run in the background, place **&** at the end):
+```
+$ npm start
+```
+When you see "Node-hub serving on Port 8080" (or whatever port you set it to), your hub is up and running!
+
+Now to actually send data to it...
+
+[<< Part 1: Initial State](Part-1.-Initial-State) - [Part 2: Using the Hub >>](Part-2.-Using-the-Hub)
