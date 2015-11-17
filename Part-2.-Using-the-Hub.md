@@ -1,0 +1,5 @@
+Remember, the hub is a way for us to secure insecure data - we have to actually send data to it for it to send the data anywhere else! 
+
+This is possible in any language from any internet-connected device so long as you can construct a basic HTTP POST.
+
+[<< Part 1. Initialize & Run the Server](Part-1.-Initialize-&-Run-the-Server) - [Part 2. Basic HTTP POST >>](Part-2.-Basic-HTTP-POST)
