@@ -17,12 +17,12 @@ Content-Length: 2
 ```
 Returns are very important to the format of the POST, so make sure to _always have 2 returns between the request/headers and the body_.
 
-In the above example, we are sending Signal1, whose current value is 18, to the bucket named "Hub_Test". You direct the POST to the hub by replacing "Hub_IP_Address" with your hub's IP address. The hub itself will timestamp your data before sending it to Initial State.
+In the above example, we are sending Signal1, whose current value is 18, to the bucket named "Hub_Test". You direct the POST to the hub by replacing "Hub_IP_Address" with your hub's IP address (i.e. 10.10.10.1). The hub itself will timestamp your data before sending it to Initial State.
 
 > Note: Content-Type and Content-Length are optional.
 
 An important thing to note is that the bucket name and signal name are inside of a URI, so they _can't contain spaces_ and _can only contain valid URI characters_. The data in the body can look however you want!
 
-Sending to the hub's IP address is only half of actually connecting the hub, however. You also need to open some sort of connection to the hub's port (like TCP). The way you accomplish this depends on the device.
+_**Sending to the hub's IP address is only half of actually connecting the hub, however. You also need to open some sort of connection (like TCP) to the hub's port (which we set to 8080).**_ The way you accomplish this depends on the device.
 
 [<< Part 2: Using the Hub](Part-2.-Using-the-Hub) - [Part 2: Example: ESP8266 >>](Part-2.-Example.-ESP8266)
