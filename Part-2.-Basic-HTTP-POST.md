@@ -1,3 +1,6 @@
+<p align="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HTTP_logo.svg/892px-HTTP_logo.svg.png" width="500"/>
+</p>
 POST is a request method supported by HTTP (which is a protocol, and, contrary to HTTPS is _not_ through a secured connection). Because it's HTTP, most cheap wireless interfaces support it. We are using POST because we are submitting data to our NodeJS server to then be encrypted and sent on it's way to Initial State.
 
 A POST usually consists of a URI and then the "content", which, in our case, is our data.
