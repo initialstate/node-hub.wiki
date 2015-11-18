@@ -15,11 +15,16 @@ Content-Length: 2
 
 18
 ```
+> Note: Content-Type and Content-Length are optional.
+
 Returns are very important to the format of the POST, so make sure to _always have 2 returns between the request/headers and the body_.
 
-In the above example, we are sending Signal1, whose current value is 18, to the bucket named "Hub_Test". You direct the POST to the hub by replacing "Hub_IP_Address" with your hub's IP address (i.e. 10.10.10.1). The hub itself will timestamp your data before sending it to Initial State.
+In the above example, we are sending Signal1, whose current value is 18, to the bucket named "Hub_Test". You direct the POST to the hub by replacing "Hub_IP_Address" with your hub's IP address (i.e. 10.10.10.1). You can find the Pi's IP address with the command:
+```
+$ hostname -I
+```
 
-> Note: Content-Type and Content-Length are optional.
+The hub itself will timestamp your data before sending it to Initial State.
 
 An important thing to note is that the bucket name and signal name are inside of a URI, so they _can't contain spaces_ and _can only contain valid URI characters_. The data in the body can look however you want!
 
