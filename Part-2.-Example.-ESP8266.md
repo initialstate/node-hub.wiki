@@ -1,3 +1,7 @@
+<p align="center">
+<img src="http://www.seeedstudio.com/depot/images/product/WiFi%20Serial%20Transceiver%20Module.jpg" width="500"/>
+</p>
+
 The ESP8266 is an incredibly cheap WiFi chip that has become an increasingly popular way to give microcontrollers internet connectivity.
 
 ESP8266-based boards are great examples of powerful, cheap boards that can't handle TLS encryption.
