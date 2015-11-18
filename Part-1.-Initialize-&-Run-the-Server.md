@@ -32,3 +32,5 @@ When you see "Node-hub serving on Port 8080" (or whatever port you set it to), y
 Now to actually send data to it...
 
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 2: Using the Hub >>](Part-2.-Using-the-Hub)
+
+> Note: I tried everything to make the server restart on reboot - crontab, bash, forever, pm2 - but to no avail. Just know that if your Pi gets turned off, you'll need to restart the server.
