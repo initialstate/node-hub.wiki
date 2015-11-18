@@ -16,7 +16,7 @@ We’re going to create another environmental variable with our access key. Run 
 $ export IS_API_ACCESS_KEY=“Your_Access_Key”
 ```
 
-> Note: This way of exporting environmental variables is temporary - they will disappear after powering down or rebooting the Pi. We will address this later.
+> Note: This way of exporting environmental variables is temporary - they will disappear after powering down or rebooting the Pi. To export them permanently, run: **echo "export IS_HUB_PORT=8080" >> ~/.bashrc** and **echo "export IS_API_ACCESS_KEY="access_key"" >> ~/.bashrc**
 
 ###Step 2. Start the hub
 To actually start running the hub, make sure that you are in the node-hub directory:
