@@ -6,7 +6,7 @@ All we have to do is clone this repository onto the Pi:
 $ git clone https://github.com/InitialState/node-hub.git
 ```
 
-Once that's done, navigate into the node-hub directory and use npm (installed when we installed node) to install the server:
+Once that's done, navigate into the node-hub directory and use npm (installed when we installed node) to install the dependencies:
 ```
 $ cd node-hub
 $ npm install
