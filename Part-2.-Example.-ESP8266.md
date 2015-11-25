@@ -23,6 +23,6 @@ POST http://hubIP/bucketKey/signalName\r\n Content-Type: text/plain\r\n Content-
 ```
 > Note: \r\n represents a return and allows you to construct the entire request before sending it
 
-If you'd like a complete example of sending to the hub through a microcontroller attached to an ESP8266, [check out our Cactus Micro sketch](https://github.com/InitialState/piot-athome-arduino/blob/master/HubTest.ino).
+If you'd like a complete example of sending to the hub through a microcontroller attached to an ESP8266, [check out our Cactus Micro tutorial](https://github.com/InitialState/piot-athome-arduino/wiki).
 
 [<< Part 2: Basic HTTP POST](Part-2.-Basic-HTTP-POST) - [Part 2: Example: Cactus Micro >>](Part-2.-Example.-Cactus-Micro)
