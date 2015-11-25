@@ -10,3 +10,4 @@
 - [**Part 2**: Using the Hub](Part-2.-Using-the-Hub)
     - [Basic HTTP POST](Part-2.-Basic-HTTP-POST)
     - [Example: ESP8266](Part-2.-Example.-ESP8266)
+    - [Example: Cactus Micro](Part-2.-Example.-Cactus-Micro)
