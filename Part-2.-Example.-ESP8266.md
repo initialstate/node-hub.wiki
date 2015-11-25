@@ -25,4 +25,4 @@ POST http://hubIP/bucketKey/signalName\r\n Content-Type: text/plain\r\n Content-
 
 If you'd like a complete example of sending to the hub through a microcontroller attached to an ESP8266, [check out our Cactus Micro sketch](https://github.com/InitialState/piot-athome-arduino/blob/master/HubTest.ino).
 
-[<< Part 2: Basic HTTP POST](Part-2.-Basic-HTTP-POST)
+[<< Part 2: Basic HTTP POST](Part-2.-Basic-HTTP-POST) - [Part 2: Example: Cactus Micro >>](Part-2.-Example.-Cactus-Micro)
