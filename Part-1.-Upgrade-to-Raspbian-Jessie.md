@@ -14,7 +14,7 @@ If it says something different, you need to upgrade!
 
 > **Note**: Another way to get Debian Jessie onto your Pi is to [reformat your SD card](https://www.raspberrypi.org/documentation/installation/installing-images/) (or format a new one) with the [Jessie image](https://www.raspberrypi.org/downloads/raspbian/). Upgrading is really for anyone who already has packages/scripts on their Pi that they don't want to overwrite with a new image.
 
-###Step 1: Make sure everything is up-to-date
+### Step 1: Make sure everything is up-to-date
 To update the Pi's current OS, run the commands:
 ```
 $ sudo apt-get update
@@ -23,7 +23,7 @@ $ sudo apt-get dist-upgrade
 ```
 These are general commands to update your Pi's software. It's always good practice to run them before installing anything. If you've run them recently, it'll take less than a minute for the Pi to update. If you haven't run them in a while/ever, they could take a couple minutes.
 
-###Step 2: Modify /etc/apt/sources.list
+### Step 2: Modify /etc/apt/sources.list
 Edit the sources.list file:
 ```
 $ sudo nano /etc/apt/sources.list
@@ -34,7 +34,7 @@ deb http://mirrordirector.raspbian.org/raspbian/ jessie main contrib non-free rp
 ```
 Save with **ctrl-x**,**y**, then **enter**.
 
-###Step 3: Upgrade to Jessie
+### Step 3: Upgrade to Jessie
 We just changed the file that tells the Pi what Raspbian image files to fetch and use for the upgrade, so now we just update/upgrade again to install Jessie.
 
 This is the part that could take an hour. Make sure that your Pi is somewhere safe while it updates!
