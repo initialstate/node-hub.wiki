@@ -1,4 +1,4 @@
-###Step 1: Set environmental variables
+### Step 1: Set environmental variables
 Before we actually start running the NodeJS server (aka the hub), we need to set two important parameters:
 
 1: **IS_HUB_PORT:** The default port that the server uses is 80 - the most common port of them all. IP addresses specify machine; ports specify specific services on that machine. That being said, port 80 is already being used by the Pi. In fact, the first 1000 ports are already being used by the Pi. So we need to set this to something above 1000, like, say, 8080.
@@ -18,7 +18,7 @@ $ export IS_API_ACCESS_KEY=“Your_Access_Key”
 
 > Note: This way of exporting environmental variables is temporary - they will disappear after powering down or rebooting the Pi. To export them permanently, run: **echo "export IS_HUB_PORT=8080" >> ~/.bashrc** and **echo "export IS_API_ACCESS_KEY="access_key"" >> ~/.bashrc**
 
-###Step 2. Start the hub
+### Step 2. Start the hub
 To actually start running the hub, make sure that you are in the node-hub directory:
 ```
 $ cd node-hub
