@@ -8,5 +8,5 @@ We will also be setting some environmental variables for the port we want our se
 
 [<< Part 1: Introduction](Home) - [Part 1: Upgrade to Raspbian Jessie >>](Part-1.-Upgrade-to-Raspbian-Jessie)
 
-```Node.js is a trademark of Joyent, Inc. and is used with its permission. We are not endorsed by or
+>*Node.js is a trademark of Joyent, Inc. and is used with its permission. We are not endorsed by or
 affiliated with Joyent.
