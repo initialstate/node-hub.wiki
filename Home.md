@@ -1,7 +1,7 @@
-#Your Very Own Raspberry Pi Smart Home Hub
+# Your Very Own Raspberry Pi Smart Home Hub
 ---
 
-#Introduction
+# Introduction
 
 <p align="center">
 <img src="https://cloud.githubusercontent.com/assets/10930201/11101738/41009400-887e-11e5-877d-2b9e01991bb8.png" width="500"/>
