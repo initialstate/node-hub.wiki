@@ -6,8 +6,7 @@ Getting the server files on your Pi is as easy as **git clone**, but installing 
 
 We will also be setting some environmental variables for the port we want our server running on and our Initial State Access Key.
 
-[<< Part 1: Introduction](Home) - [Part 1: Upgrade to Raspbian Jessie >>](Part-1.-Upgrade-to-Raspbian-Jessie)
-
-
 ```Node.js is a trademark of Joyent, Inc. and is used with its permission. We are not endorsed by or
 affiliated with Joyent.```
+
+[<< Part 1: Introduction](Home) - [Part 1: Upgrade to Raspbian Jessie >>](Part-1.-Upgrade-to-Raspbian-Jessie)
